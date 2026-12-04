@@ -8,6 +8,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
     "framer-motion": "^15.0.0",
     "gsap": "^3.12.7",
     "lucide-react": "^0.475.0",
@@ -15,10 +16,7 @@
     "oshan-portfolio-mern": "file:..",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "three": "^0.173.0"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.4",
+    "three": "^0.173.0",
     "vite": "^6.1.0"
   }
 }
