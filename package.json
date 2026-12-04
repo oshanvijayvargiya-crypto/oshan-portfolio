@@ -7,10 +7,10 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "install:all": "npm install && npm --prefix server install && npm --prefix client install --include=dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install --include=dev",
     "dev": "concurrently -n \"SERVER,CLIENT\" -c \"cyan,magenta\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
-    "build": "npm --prefix server install && npm --prefix client install --include=dev && npm --prefix client run build",
-    "start": "npm --prefix server start"
+    "build": "cd server && npm install && cd ../client && npm install --include=dev && npm run build",
+    "start": "node server/src/index.js"
   },
   "devDependencies": {
     "concurrently": "^9.1.2"
