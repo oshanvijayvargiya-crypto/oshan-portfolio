@@ -1,0 +1,45 @@
+PROJECTS 
+https://oshanwebcrescent.vercel.app/ 
+https://uday-vilas-hotel.vercel.app/
+https://software-code-quality-analysis.vercel.app/
+https://last-min-life-saver.vercel.app/
+https://stranger-things-pi.vercel.app/
+https://vote-mitra.vercel.app/
+
+links
+https://github.com/oshanvijayvargiya-crypto
+www.linkedin.com/in/oshin-vijayvargiya-4b4356375
+https://www.instagram.com/theonlyoshan.vj?fqnt=MTJ3dW82dGNnMzRxdA==
+
+
+Technologies |
+| Frontend | HTML5, CSS3, JavaScript |
+| Frontend Framework | React.js |
+| Backend Runtime | Node.js |
+| Backend Framework | Express.js |
+| Database | MongoDB, MySQL |
+| API Development | REST APIs, CRUD Operations |
+| Authentication | JWT, User Authentication |
+| AI Integration | Google Gemini API |
+| Tools | Git, GitHub, VS Code |
+
+about me 
+Hi, I'm Oshan Vijayvargiya, a Computer Science and Engineering student from Bhopal, India, with a strong interest in web development, modern technologies, and building digital experiences.
+
+I'm an aspiring Full-Stack Web Developer who enjoys transforming ideas into functional, interactive, and visually appealing websites. I love exploring new technologies, experimenting with AI-powered tools, and finding creative solutions to real-world problems.
+
+My technical journey includes working with HTML, CSS, JavaScript, React.js, Node.js, Express.js, and REST APIs. I enjoy working on both frontend and backend development, with a particular interest in creating modern user interfaces and responsive web experiences.
+
+I've worked on several projects, including AI-powered applications, interactive web platforms, and software development tools. These projects have helped me understand practical development, problem-solving, API integration, and building applications that provide real value.
+
+I'm continuously learning, improving my development skills, and exploring new possibilities in technology.
+
+My goal is to work with innovative clients and teams, build meaningful digital products, and grow as a professional Full-Stack Developer.
+
+
+my objective 
+My objective is to become a skilled Full-Stack Web Developer by continuously learning, building real-world projects, and exploring modern technologies.
+
+I want to collaborate with businesses, startups, and creative teams to develop websites and digital solutions that are not only visually appealing but also functional, scalable, and user-friendly.
+
+I believe in learning by building, experimenting with new ideas, and improving with every project.
